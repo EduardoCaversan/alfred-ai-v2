@@ -1,0 +1,8 @@
+pyttsx3
+speechrecognition
+transformers
+requests
+beautifulsoup4
+opencv-python
+face-recognition
+schedule
